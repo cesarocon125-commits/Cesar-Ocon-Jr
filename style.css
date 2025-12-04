@@ -1,0 +1,163 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    overflow-x: hidden;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+    animation: slideDown 1s ease forwards;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    font-weight: 600;
+    position: relative;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    letter-spacing: 1px;
+}
+
+.active {
+    border-bottom: 2px solid white;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+    text-align: center;
+    animation: fadeBlur 1.4s ease forwards;
+}
+
+@keyframes fadeBlur {
+    from {
+        opacity: 0;
+        filter: blur(10px);
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+    }
+}
+
+.profile-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid black;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    margin-bottom: 25px;
+    animation: float 4s infinite ease-in-out, zoomIn 1.5s ease forwards;
+}
+
+/* Floating effect */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+    100% { transform: translateY(0); }
+}
+
+/* Smooth zoom entrance */
+@keyframes zoomIn {
+    from { transform: scale(0.6); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.hero h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    animation: slideUp 1.4s ease forwards;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================
+   BUTTON (SUPER CLEAN)
+================================ */
+.btn {
+    margin-top: 15px;
+    padding: 12px 28px;
+    background: #000;
+    color: #fff;
+    border-radius: 6px;
+    display: inline-block;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* ================================
+   ABOUT PAGE
+================================ */
+.about-section {
+    padding: 120px 50px;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    animation: fadeBlur 1s ease forwards;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 18px;
+    line-height: 1.8;
+}
